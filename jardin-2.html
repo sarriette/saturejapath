@@ -10,6 +10,11 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Fontdiner+Swanky&family=Jacquarda+Bastarda+9&family=Reenie+Beanie&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=The+Girl+Next+Door&display=swap" rel="stylesheet">
+<SCRIPT>
+function AccesProtege() {
+	self.location.href=prompt("entrer la clé :","") + ".html";
+	}
+</SCRIPT>
 <script type="text/javascript">
 // <![CDATA[
 var colours=new Array("#f700ff", "#ffaa00", "#c300ff", "#65950b", "#d2f200"); // what colour are the blobs ("#93f", "#3f9", "#f39", "#39f", "#9f3")
@@ -279,6 +284,10 @@ function set_width() {
       z-index: 2;
     }
 
+    a:hover {
+      cursor: url(images/cursors/Hand.cur), pointer;
+    }
+
     a.pink {
         color:blue;
     }
@@ -304,6 +313,11 @@ function set_width() {
       height: auto;
       z-index: 2;
     }
+
+    .boite-bas {
+      display: flex;
+      flex-direction: column;
+    }
 </style>
 
 <body>
@@ -322,9 +336,14 @@ function set_width() {
             </a>
         </div>
 
-        <div class="mono center"><a href="jardin.html" class="mono pink">
-            retourner au jardin citrouille
-        </a></div>
+        <div class="mono center boite-bas">
+          <a href="javascript:AccesProtege()" class="mono pink">
+            ▶ continuer à explorer le jardin
+          </a>
+          <a href="jardin.html" class="mono pink">
+            ▶ retourner sur ses pas
+          </a>
+        </div>
     </main>
 
 </body>
