@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Entrée cave</title> 
+        <!-- <link rel="stylesheet" href="style.css"> -->
+        <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Fontdiner+Swanky&family=Jacquarda+Bastarda+9&family=Reenie+Beanie&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=The+Girl+Next+Door&display=swap" rel="stylesheet">
+
+
+<style>
+    #menu-container {
+      position: fixed; /* reste collé à gauche même si la scène est centrée */
+      top: 1px;
+      left: 1px;
+      z-index: 999;
+    }
+
+        :root {
+      --w: 1195px;   /* largeur fixe de la scène */
+      --h: 672px;    /* hauteur fixe de la scène */
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: #ffffff; 
+      background-size: cover;
+      color: #000000;
+      display: grid;
+      place-items: center;
+      cursor: url(images/blackrat_norm.cur), pointer;
+    }
+
+    .center {
+        display: block;
+        margin:auto;
+        text-align: center;
+    }
+
+    /* --- image centrale --- */
+    
+
+    /* --- Objets superposés (webp transparents) --- */
+    .objet {
+      position: absolute;
+      z-index: 3;
+      pointer-events: auto;
+      transition: filter .01s ease;
+    }
+
+    .objet:hover {
+      /* Glow qui suit la transparence de l'image */
+      filter: drop-shadow(0 0 15px rgb(225, 0, 255)); /* rgba(226, 241, 131, 0.95) */
+      cursor: url(images/blackrat_link.cur), pointer;
+    }
+
+    a {
+        cursor: url(images/blackrat_link.cur), pointer;
+    }
+
+    a:hover {
+      cursor: url(images/blackrat_link.cur), pointer;
+    }
+
+    a.pink {
+        color:blue;
+    }
+
+    a.pink:hover {
+        color:magenta;
+        cursor: url(images/blackrat_link.cur), pointer;
+    }
+
+    .boite-bas {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .img-550 {
+        height: 550px;
+        width: auto;
+    }
+</style>
+
+
+<body>
+
+    <main>
+        <div class="">
+            <img src="images/carrières/01.jpeg" class="img-550">
+        </div>
+
+        <div class="mono center boite-bas">
+            <div class="center boite-texte">
+                <p>texte descriptif</p>
+            </div>
+            <a href="zc-02.html" class="mono pink">► avancer tout droit</a>
+        </div>
+    </main>
+
+</body>
+
+</head>
+</html>
