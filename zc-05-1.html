@@ -3,89 +3,46 @@
     <head>
         <meta charset="utf-8">
         <title>Rails</title> 
-        <!-- <link rel="stylesheet" href="style.css"> -->
+        <link rel="stylesheet" href="style-carr.css">
         <link rel="icon" href="images/favicon.ico" type="image/x-icon">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Fontdiner+Swanky&family=Jacquarda+Bastarda+9&family=Reenie+Beanie&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=The+Girl+Next+Door&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Jacquard+12&family=Lacquer&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 
+<body class="body-fresque pickaxe">
+        <audio id="fanfare" autoplay>
+        <source src="sounds/fanfare.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script>
+        window.addEventListener("load", () => {
+            const son = document.getElementById("fanfare");
+        
+            son.play().catch(error => {
+                console.log("Autoplay refusé par le navigateur.");
+            });
+        });
+    </script>
 
-<style>
-    html, body {
-      height: 100%;
-      margin: 0;
-      background: #ffffff; 
-      background-size: cover;
-      color: #000000;
-      display: grid;
-      place-items: center;
-      cursor: url(images/blackrat_norm.cur), pointer;
-    }
-
-    .center {
-        display: block;
-        margin:auto;
-        text-align: center;
-    }
-
-    /* --- Objets superposés (webp transparents) --- */
-    .objet {
-      position: absolute;
-      z-index: 3;
-      pointer-events: auto;
-      transition: filter .01s ease;
-    }
-
-    .objet:hover {
-      /* Glow qui suit la transparence de l'image */
-      filter: drop-shadow(0 0 15px rgb(225, 0, 255)); /* rgba(226, 241, 131, 0.95) */
-      cursor: url(images/blackrat_link.cur), pointer;
-    }
-
-    a {
-        cursor: url(images/blackrat_link.cur), pointer;
-    }
-
-    a:hover {
-      cursor: url(images/blackrat_link.cur), pointer;
-    }
-
-    a.pink {
-        color:blue;
-    }
-
-    a.pink:hover {
-        color:magenta;
-        cursor: url(images/blackrat_link.cur), pointer;
-    }
-
-    .boite-bas {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .img-550 {
-        height: 550px;
-        width: auto;
-    }
-</style>
-
-
-<body>
-
-    <main>
+    <main class="contenu">
         <div class="">
             <img src="images/carrières/05-1.jpeg" class="img-550">
         </div>
 
-        <div class="mono center boite-bas">
-            <div class="center boite-texte">
-                <p>texte descriptif</p>
-            </div>
-            <a href="zc-05-2.html" class="mono pink">► aller encore à gauche</a>
+        <div class="boite-texte">
+            <img src="images/carrières/element1.webp" class="element1">
+            <p class="jacquard pt14 jaune">
+                Avec les cubes de pierre et les rails abandonnés, on se croirait
+                presque dans minecraft.
+                <br>
+                Les petits rails de ce type n'étaient pas fixés et étaient
+                déplacés au fur et à mesure pour transporter les blocs sur
+                 des petits wagons-plateaux pouvant supporter jusqu'à 2000 
+                 voire 3000 kg.
+            </p>
+            <img src="images/carrières/element2.webp" class="element2">
         </div>
+            <a href="zc-05-2.html" class="jacquard pt22">► aller encore à gauche</a>
     </main>
 
 </body>

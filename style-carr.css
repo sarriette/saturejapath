@@ -1,0 +1,141 @@
+.body-fresque {
+    background-image: url(images/carrières/dithered4.webp);
+    background-size: cover;
+}
+
+.body-entree {
+    background-image: url(images/carrières/entree1.jpeg);
+    background-size: cover;
+}
+
+.contenu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+}
+
+.img-550 {
+    height: 550px;
+    width: auto;
+    border: 60px solid transparent;
+    padding-right: 5px;
+    padding-top: 5px;
+    padding-left: -5px;
+    box-sizing: border-box;
+    border-image: url(images/borders/contour7-2.png) 190 round;
+}
+
+.jacquard {
+  font-family: "Jacquard 12", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.pt14 {
+    font-size: 14pt;
+}
+
+.pt16 {
+    font-size: 16pt;
+}
+
+.pt18 {
+    font-size: 18pt;
+}
+
+.pt20 {
+    font-size: 20pt;
+}
+
+.pt22 {
+    font-size: 22pt;
+}
+
+.jaune {
+    color: #def0f5;
+    /*background-color: #1a1a1c;*/
+    margin: 0px;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  color: #000000;
+  display: grid;
+  place-items: center;
+  cursor: url(images/blackrat_norm.cur), pointer;
+}
+
+.center {
+    display: block;
+    margin: auto;
+    text-align: center;
+}
+
+/* --- Objets superposés (webp transparents) --- */
+.objet {
+  position: absolute;
+  z-index: 3;
+  pointer-events: auto;
+  transition: filter .01s ease;
+}
+
+.objet:hover {
+  /* Glow qui suit la transparence de l'image */
+  filter: drop-shadow(0 0 15px rgb(225, 0, 255)); /* rgba(226, 241, 131, 0.95) */
+  cursor: url(images/blackrat_link.cur), pointer;
+}
+
+a {
+    cursor: url(images/blackrat_link.cur), pointer;
+    text-decoration: none;
+    color:#5f0707;
+    text-shadow: #8c9dac 2px 2px 2px;
+}
+
+a:hover {
+  cursor: url(images/blackrat_link.cur), pointer;
+  text-decoration: underline;
+  color:#5f0707;
+  text-shadow: #1a1a1c;
+}
+
+.boite-bas {
+  display: flex;
+  flex-direction: column;
+}
+
+.boite-texte {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    margin-top: 20px;
+    padding: 3px;
+    background-color: #1a1a1c;
+    border: 1px dashed #ffe416;
+}
+
+.element1 {
+    position: absolute;
+     /*top:70px;*/
+     bottom: -30px;
+     left:780px;
+     width: 60px;
+     height: auto;
+}
+
+.element2 {
+    position: absolute;
+     top:-30px;
+     left:-40px;
+     width: 70px;
+     height: auto;
+}
+
+.pickaxe {
+    cursor: url(images/cursors/Diamond\ Pickaxe\ -\ Alternate\ select.cur), pointer;
+}
