@@ -9,7 +9,7 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Fontdiner+Swanky&family=Jacquarda+Bastarda+9&family=Reenie+Beanie&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=The+Girl+Next+Door&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Fontdiner+Swanky&family=Jacquard+12&family=Jacquarda+Bastarda+9&family=Reenie+Beanie&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=The+Girl+Next+Door&display=swap" rel="stylesheet">
 
 
 <style>
@@ -19,18 +19,95 @@
       left: 1px;
       z-index: 999;
     }
+
+    .mono {
+        font-family: "Space Mono";
+        font-size: 9pt;
+        text-align: justify;
+    }
+
+    .blibli {
+      background-color: rgb(232, 255, 205);
+      border: dashed 1px rgb(210, 41, 41);
+    }
+
+    .main {
+      position: relative;
+    }
+
+    .b1 {
+      position: absolute;
+      width: 300px;
+      height: auto;
+      top: 50px;
+      left: 30px;
+    }
+
+    .b2 {
+      position: absolute;
+      width: 300px;
+      height: auto;
+      top: 150px;
+      left: 300px;
+    }
+
+    .b3 {
+      background-image: url(images/banner-50.png);
+      position: absolute;
+      width: 500px;
+      height: auto;
+      top: 500px;
+      left: 100px;
+    }
+
+    .b4 {
+      position: absolute;
+      width: 350px;
+      height: auto;
+      top: 160px;
+      right: 160px;
+    }
+
+    .b5 {
+      background-color: rgb(237, 250, 255);
+      position: absolute;
+      top: 360px;
+      left: 800px;
+    }
+
+    .entrer {
+      position: absolute;
+      bottom: 200px;
+      right: 300px;
+    } 
+
+    .plan {
+      height: 80px;
+      width: auto;
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+    }
 </style>
 
 
 <body class="body-entree">
 
     <main>
-      image du plan où on peut le survoler et ça affiche les images
-      <br>prenez vos frontales et OUVREZ GRAND VOS OREILLES (=AUTORISEZ L'AUDIO SUR VOS NAVIGATEURS A GAUCHE DE LA BARRE DE RECHERCHE)
-      <br> note : chemin reconstitué, ne pas surtout s'appuyer sur ce plan fictif pour explorer les carrières
+      <div class="b1 blibli mono">Vous venez de découvrir l'entrée d'une carrière secrète, abandonnée depuis plus d'un siècle.</div>
+      <div class="b2 blibli mono">Prenez vos frontales et OUVREZ GRAND VOS OREILLES (=AUTORISEZ L'AUDIO SUR VOS NAVIGATEURS A GAUCHE DE LA BARRE DE RECHERCHE)</div>
+      <div class="b4 blibli mono">Ouvrez également grand vos yeux, car vous risquez 
+        de remarquer des choses qui vous paraissent bizarres, qui vous interrogerons certainement 
+        et qui sembleront peut-être trop lointaines quand vous remonterez à la surface de la terre pour vous en souvenir...
+        qui sait ce que les poussières profondes pourront faire
+        à votre esprit...
+      </div>
+      <div class="b3 blibli mono">Note : vous allez circuler sur chemin fictif et reconstitué, ne pas surtout s'appuyer sur celui-ci pour explorer les carrières irl !</div>
+      <div class="b5 blibli mono">be curious, but <i>don't get lost</i>...</div>
+      <div><img src="images/carrières/papierfroisse4.webp" class="plan"></div>
 
-        <div class="mono center boite-bas">
-          <a href="zc-01.html" class="mono pink">► entrer dans la carrière</a>
+        <div>
+          <a href="zc-01.html" class="jacquard pt50 entrer">► entrer</a>
         </div>
     </main>
 

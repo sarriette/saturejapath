@@ -54,6 +54,10 @@
     font-size: 22pt;
 }
 
+.pt50 {
+    font-size: 50pt;
+}
+
 .jaune {
     color: #def0f5;
     /*background-color: #1a1a1c;*/
